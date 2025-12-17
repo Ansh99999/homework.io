@@ -1,6 +1,6 @@
 while True:
     # Display menu
-    print("Calculator Menu")
+    print("\nCalculator Menu")
     print("1. Add")
     print("2. Subtract")
     print("3. Multiply")
@@ -15,8 +15,12 @@ while True:
         break
 
     # Get numbers to operate on
-    num1 = float(input("Enter first number: "))
-    num2 = float(input("Enter second number: "))
+    try:
+        num1 = float(input("Enter first number: "))
+        num2 = float(input("Enter second number: "))
+    except ValueError:
+        print("Invalid input. Please enter numbers only.")
+        continue
 
     # Perform calculation based on user choice
     if choice == '1':
