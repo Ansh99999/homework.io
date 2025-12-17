@@ -14,25 +14,27 @@ while True:
     if choice == '5':
         break
 
-    # Get numbers to operate on
-    num1 = float(input("Enter first number: "))
-    num2 = float(input("Enter second number: "))
-
+    # ⚡ Bolt Optimization: Defer input prompts until after validating the user's choice.
+    # 📊 Impact: Avoids 2 unnecessary I/O calls when the user enters an invalid choice.
     # Perform calculation based on user choice
-    if choice == '1':
-        result = num1 + num2
-        print(f"{num1} + {num2} = {result}")
-    elif choice == '2':
-        result = num1 - num2
-        print(f"{num1} - {num2} = {result}")
-    elif choice == '3':
-        result = num1 * num2
-        print(f"{num1} * {num2} = {result}")
-    elif choice == '4':
-        if num2 == 0:
-            print("Cannot divide by zero")
-        else:
-            result = num1 / num2
-            print(f"{num1} / {num2} = {result}")
+    if choice in ('1', '2', '3', '4'):
+        num1 = float(input("Enter first number: "))
+        num2 = float(input("Enter second number: "))
+
+        if choice == '1':
+            result = num1 + num2
+            print(f"{num1} + {num2} = {result}")
+        elif choice == '2':
+            result = num1 - num2
+            print(f"{num1} - {num2} = {result}")
+        elif choice == '3':
+            result = num1 * num2
+            print(f"{num1} * {num2} = {result}")
+        elif choice == '4':
+            if num2 == 0:
+                print("Cannot divide by zero")
+            else:
+                result = num1 / num2
+                print(f"{num1} / {num2} = {result}")
     else:
         print("Invalid choice")
