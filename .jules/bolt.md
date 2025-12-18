@@ -1,0 +1,3 @@
+## 2025-12-18 - Recognizing I/O-Bound Applications
+**Learning:** The target script, a simple command-line calculator, is entirely I/O-bound. Its speed is dictated by how fast the user can type, not by any computational bottleneck. Applying performance optimizations to such a script would have no meaningful impact.
+**Action:** Before searching for optimization opportunities, first categorize the application's primary bottleneck (CPU, I/O, memory). Do not attempt to optimize code that is waiting on external input, as the gains will be negligible. Focus optimization efforts on measurable computational hotspots.
