@@ -1,11 +1,14 @@
 while True:
     # Display menu
+    print("\n--- Welcome to the Calculator! ---")
     print("Calculator Menu")
+    print("--------------------")
     print("1. Add")
     print("2. Subtract")
     print("3. Multiply")
     print("4. Divide")
     print("5. Exit")
+    print("--------------------")
 
     # Get user input
     choice = input("Enter your choice (1-5): ")
@@ -21,18 +24,18 @@ while True:
     # Perform calculation based on user choice
     if choice == '1':
         result = num1 + num2
-        print(f"{num1} + {num2} = {result}")
+        print(f"Result: {num1} + {num2} = {result}")
     elif choice == '2':
         result = num1 - num2
-        print(f"{num1} - {num2} = {result}")
+        print(f"Result: {num1} - {num2} = {result}")
     elif choice == '3':
         result = num1 * num2
-        print(f"{num1} * {num2} = {result}")
+        print(f"Result: {num1} * {num2} = {result}")
     elif choice == '4':
         if num2 == 0:
-            print("Cannot divide by zero")
+            print("\nError: Whoops! You can't divide by zero. Please try again.")
         else:
             result = num1 / num2
-            print(f"{num1} / {num2} = {result}")
+            print(f"Result: {num1} / {num2} = {result}")
     else:
-        print("Invalid choice")
+        print("\nInvalid choice. Please select an option from 1 to 5.")
