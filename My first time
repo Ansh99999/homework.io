@@ -1,12 +1,12 @@
-while True:
-    # Display menu
-    print("Calculator Menu")
-    print("1. Add")
-    print("2. Subtract")
-    print("3. Multiply")
-    print("4. Divide")
-    print("5. Exit")
+# Display menu once to avoid redundant I/O in the loop.
+print("Calculator Menu")
+print("1. Add")
+print("2. Subtract")
+print("3. Multiply")
+print("4. Divide")
+print("5. Exit")
 
+while True:
     # Get user input
     choice = input("Enter your choice (1-5): ")
 
